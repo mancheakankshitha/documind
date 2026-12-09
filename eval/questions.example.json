@@ -1,0 +1,11 @@
+[
+  {"question": "What does recall measure?", "source": "model_evaluation_notes.pdf", "page": 1},
+  {"question": "Why can accuracy be misleading?", "source": "model_evaluation_notes.pdf", "page": 1},
+  {"question": "How does the F1 score combine precision and recall?", "source": "model_evaluation_notes.pdf", "page": 1},
+  {"question": "What is stratified k-fold cross-validation?", "source": "model_evaluation_notes.pdf", "page": 2},
+  {"question": "What is data leakage?", "source": "model_evaluation_notes.pdf", "page": 2},
+  {"question": "How can overfitting be reduced?", "source": "model_evaluation_notes.pdf", "page": 2},
+  {"question": "Why should forecasting use a time-based split?", "source": "model_evaluation_notes.pdf", "page": 3},
+  {"question": "How is WAPE calculated?", "source": "model_evaluation_notes.pdf", "page": 3},
+  {"question": "What is a seasonal naive baseline?", "source": "model_evaluation_notes.pdf", "page": 3}
+]
